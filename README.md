@@ -15,3 +15,7 @@ A computer-assisted proof that π(n) ≤ 2T(n) for every n, Colton's 1999 conjec
 ### OEIS and Lean
 
 Nine OEIS entries carry my name ([search](https://oeis.org/search?q=%22Leandre+Jack%22)), several from computations on Erdős problems, which are in [erdos-computations](https://github.com/leandrejack-afk/erdos-computations). Three of my contributions are merged in Google DeepMind's [formal-conjectures](https://github.com/google-deepmind/formal-conjectures): Erdős problem 430, and corrected statements of problems 11 and 873.
+
+### Stratum ICS
+
+I run [Stratum ICS](https://stratumics.com), a business registered in Georgetown, Guyana, that prepares Washington Clean Buildings filings and moves Atlassian apps from Connect to Forge, at a fixed price.
