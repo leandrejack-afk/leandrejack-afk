@@ -18,4 +18,4 @@ Nine OEIS entries carry my name ([search](https://oeis.org/search?q=%22Leandre+J
 
 ### Stratum ICS
 
-I run [Stratum ICS](https://stratumics.com), a business registered in Georgetown, Guyana, that prepares energy filings for buildings in Washington State, on a system it built, and builds systems for companies.
+I run [Stratum ICS](https://stratumics.com), a business registered in Georgetown, Guyana, that designs and builds systems for companies, and prepares energy filings for buildings in Washington State, on a system of its own.
